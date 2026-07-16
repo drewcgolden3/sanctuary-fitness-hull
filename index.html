@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanctuary Fitness — Nantasket Beach, Hull, MA</title>
+<meta name="description" content="Holistic healing at Nantasket Beach — Reiki, breathwork, sound, yoga, and movement guided by healers who treat the whole person.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#141019; --panel:#1f1927; --accent:#c9a24b; --text:#f3eee6; --muted:#a89d8f; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--text); font-family:'Jost',sans-serif; line-height:1.6; }
+h1,h2,h3 { font-family:'Cormorant Garamond',serif; line-height:1.15; }
+a { color:var(--accent); text-decoration:none; }
+nav { position:sticky; top:0; z-index:10; display:flex; justify-content:space-between; align-items:center;
+  padding:1rem 6vw; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(12px);
+  border-bottom:1px solid color-mix(in srgb, var(--text) 10%, transparent); }
+nav .logo { font-family:'Cormorant Garamond',serif; font-size:1.15rem; letter-spacing:.04em; color:var(--text); }
+nav .links a { margin-left:1.6rem; color:var(--muted); font-size:.92rem; }
+nav .links a.btn { color:#fff; }
+.btn { display:inline-block; background:var(--accent); color:#fff; padding:.8rem 1.9rem;
+  border-radius:999px; font-weight:600; letter-spacing:.03em; transition:transform .15s ease, opacity .15s; }
+.btn:hover { transform:translateY(-2px); opacity:.92; }
+.btn.ghost { background:transparent; border:1.5px solid var(--accent); color:var(--accent); }
+header { min-height:88vh; display:flex; flex-direction:column; justify-content:center; padding:8vh 6vw;
+  background:
+    radial-gradient(1100px 500px at 85% -10%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%),
+    radial-gradient(700px 420px at -10% 110%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 55%); }
+header .kicker { color:var(--accent); text-transform:uppercase; letter-spacing:.28em; font-size:.8rem; font-weight:600; margin-bottom:1.2rem; }
+header h1 { font-size:clamp(2.4rem,6vw,4.6rem); max-width:15ch; margin-bottom:1.4rem; }
+header p { max-width:52ch; color:var(--muted); font-size:1.12rem; margin-bottom:2.2rem; }
+header .actions { display:flex; gap:1rem; flex-wrap:wrap; }
+section { padding:10vh 6vw; }
+.section-label { color:var(--accent); text-transform:uppercase; letter-spacing:.24em; font-size:.78rem; font-weight:600; margin-bottom:.8rem; }
+section h2 { font-size:clamp(1.7rem,3.6vw,2.6rem); margin-bottom:2.4rem; max-width:22ch; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.4rem; }
+.card { background:var(--panel); border:1px solid color-mix(in srgb, var(--text) 8%, transparent);
+  border-radius:18px; padding:2rem 1.8rem; transition:transform .18s ease, border-color .18s; }
+.card:hover { transform:translateY(-4px); border-color:color-mix(in srgb, var(--accent) 55%, transparent); }
+.card h3 { font-size:1.2rem; margin-bottom:.7rem; color:var(--text); }
+.card p { color:var(--muted); font-size:.98rem; }
+.stats { display:flex; gap:3.4rem; flex-wrap:wrap; margin-top:3rem; }
+.stat .num { display:block; font-family:'Cormorant Garamond',serif; font-size:2.4rem; color:var(--accent); }
+.stat .lbl { color:var(--muted); font-size:.9rem; text-transform:uppercase; letter-spacing:.1em; }
+.about { background:var(--panel); }
+.about .inner { max-width:68ch; }
+.about p { color:var(--muted); font-size:1.08rem; margin-bottom:1.2rem; }
+.cta-band { text-align:center; background:
+  linear-gradient(color-mix(in srgb, var(--accent) 12%, var(--bg)), var(--bg)); }
+.cta-band h2 { margin:0 auto 1.2rem; }
+.cta-band p { color:var(--muted); max-width:50ch; margin:0 auto 2rem; }
+footer { padding:5vh 6vw 6vh; border-top:1px solid color-mix(in srgb, var(--text) 10%, transparent);
+  display:flex; justify-content:space-between; gap:2rem; flex-wrap:wrap; }
+footer .col p { color:var(--muted); font-size:.95rem; }
+footer .logo { font-family:'Cormorant Garamond',serif; font-size:1.1rem; margin-bottom:.6rem; }
+.note { width:100%; margin-top:2.5rem; color:color-mix(in srgb, var(--muted) 70%, transparent); font-size:.8rem; }
+@media (max-width:640px) { nav .links a:not(.btn) { display:none; } .stats { gap:2rem; } }
+</style>
+</head>
+<body>
+<nav>
+  <span class="logo">Sanctuary Fitness</span>
+  <span class="links">
+    <a href="#services">Experiences</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="btn" href="#contact">Book an Experience</a>
+  </span>
+</nav>
+<header>
+  <div class="kicker">Mind • Body • Soul</div>
+  <h1>A brave and sacred space by the sea.</h1>
+  <p>Holistic healing at Nantasket Beach — Reiki, breathwork, sound, yoga, and movement guided by healers who treat the whole person.</p>
+  <div class="actions">
+    <a class="btn" href="#contact">Book an Experience</a>
+    <a class="btn ghost" href="#services">Explore Experiences</a>
+  </div>
+</header>
+<section id="services">
+  <div class="section-label">Experiences</div>
+  <h2>Modalities for the whole you</h2>
+  <div class="grid"><div class="card"><h3>Holy Fire® Reiki</h3><p>Energy healing rooted in Holy Fire III World Peace lineage, delivered with love.</p></div><div class="card"><h3>Breathwork &amp; Meditation</h3><p>Guided practices that calm the nervous system and reconnect you to yourself.</p></div><div class="card"><h3>Sound &amp; Frequency</h3><p>Sound baths, frequency, and light language experiences for deep restoration.</p></div><div class="card"><h3>Yoga, Dance &amp; Movement</h3><p>Embodied practice blending Eastern and Western modalities steps from the ocean.</p></div></div>
+</section>
+<section class="about" id="about">
+  <div class="inner">
+    <div class="section-label">About</div>
+    <h2>Guiding individuals back to themselves</h2>
+    <p>Sanctuary&#x27;s healers integrate polarity, cranial sacral, reflexology, acupressure, and aromatherapy — primarily for prevention and wellness, always with love.</p>
+    <div class="stats"><div class="stat"><span class="num">10+</span><span class="lbl">Healing Modalities</span></div><div class="stat"><span class="num">1</span><span class="lbl">Beachside Studio</span></div><div class="stat"><span class="num">365</span><span class="lbl">Days of Sanctuary</span></div></div>
+  </div>
+</section>
+<section class="cta-band" id="contact">
+  <h2>Your healing has a home at the beach.</h2>
+  <p>Book online and step into a space held just for you.</p>
+  <a class="btn" href="mailto:book@sanctuaryfit365.com">Book an Experience</a>
+</section>
+<footer>
+  <div class="col">
+    <div class="logo">Sanctuary Fitness</div>
+    <p>Nantasket Beach, Hull, MA</p>
+  </div>
+  <div class="col"><p><a href="tel:7812224151">781-222-4151</a></p><p><a href="mailto:book@sanctuaryfit365.com">book@sanctuaryfit365.com</a></p><p>121 Nantasket Ave, Suite 106, Nantasket Beach, MA 02045</p></div>
+  <p class="note">Concept design — built as a free visual demo. Not affiliated with or endorsed by Sanctuary Fitness.</p>
+</footer>
+</body>
+</html>
